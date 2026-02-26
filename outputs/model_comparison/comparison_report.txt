@@ -1,0 +1,62 @@
+======================================================================
+Object Detection Model Comparison Report
+======================================================================
+Generated: 2026-01-20 09:34:13
+Dataset: PPE Safety Equipment (Optimized)
+Dataset Size: ~10k images (7k train, 2k val, 1k test)
+Classes: 2 (PPE, NO-PPE)
+
+======================================================================
+PERFORMANCE COMPARISON
+======================================================================
+
+Model                Status       mAP@0.5      mAP@0.5:0.95    Time (min)  
+----------------------------------------------------------------------
+YOLOv13              success      0.3762       0.1967          98.7        
+RT-DETR              success      0.3540       0.1872          3283.5      
+Faster R-CNN         success      0.0000       0.0000          297.0       
+
+======================================================================
+DETAILED RESULTS
+======================================================================
+
+YOLOv13:
+  status: success
+  training_time_minutes: 98.74086584647496
+  training_time_hours: 1.6456810974412495
+  epochs: 10
+  imgsz: 512
+  batch_size: 16
+  map50: 0.37620162299358095
+  map50_95: 0.19671882997028892
+  precision: 0.4798983202792607
+  recall: 0.3780094492143534
+  best_weights: outputs\model_comparison\yolov13\weights\best.pt
+
+RT-DETR:
+  status: success
+  training_time_minutes: 3283.4606198032698
+  training_time_hours: 54.72434366338783
+  epochs: 10
+  imgsz: 512
+  batch_size: 8
+  map50: 0.3539503106360331
+  map50_95: 0.1871636593753862
+  precision: 0.4679292599007664
+  recall: 0.3614733240959105
+  best_weights: outputs\model_comparison\rtdetr\weights\best.pt
+
+Faster R-CNN:
+  status: success
+  training_time_minutes: 297.01997605959576
+  training_time_hours: 4.950332934326596
+  epochs: 10
+  imgsz: 512
+  batch_size: 1
+  map50: 0.0
+  map50_95: 0.0
+  precision: 0.0
+  recall: 0.0
+  fps: 42.42753701620283
+  best_weights: outputs\model_comparison\faster_rcnn\best.pt
+

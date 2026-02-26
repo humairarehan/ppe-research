@@ -1,0 +1,61 @@
+{
+  "completed_models": [
+    "YOLOv13",
+    "RT-DETR",
+    "Faster R-CNN",
+    "DETR"
+  ],
+  "results": [
+    {
+      "model": "YOLOv13",
+      "status": "success",
+      "training_time_minutes": 98.74086584647496,
+      "training_time_hours": 1.6456810974412495,
+      "epochs": 10,
+      "imgsz": 512,
+      "batch_size": 16,
+      "map50": 0.37620162299358095,
+      "map50_95": 0.19671882997028892,
+      "precision": 0.4798983202792607,
+      "recall": 0.3780094492143534,
+      "best_weights": "outputs\\model_comparison\\yolov13\\weights\\best.pt"
+    },
+    {
+      "model": "RT-DETR",
+      "status": "success",
+      "training_time_minutes": 3283.4606198032698,
+      "training_time_hours": 54.72434366338783,
+      "epochs": 10,
+      "imgsz": 512,
+      "batch_size": 8,
+      "map50": 0.3539503106360331,
+      "map50_95": 0.1871636593753862,
+      "precision": 0.4679292599007664,
+      "recall": 0.3614733240959105,
+      "best_weights": "outputs\\model_comparison\\rtdetr\\weights\\best.pt"
+    },
+    {
+      "model": "Faster R-CNN",
+      "status": "success",
+      "training_time_minutes": 297.01997605959576,
+      "training_time_hours": 4.950332934326596,
+      "epochs": 10,
+      "imgsz": 512,
+      "batch_size": 1,
+      "map50": 0.0,
+      "map50_95": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "fps": 42.42753701620283,
+      "best_weights": "outputs\\model_comparison\\faster_rcnn\\best.pt"
+    },
+    {
+      "model": "DETR",
+      "status": "skipped",
+      "error": "Scipy import timeout on Windows",
+      "note": "Use Linux/WSL2 for DETR, or train without transformer-based models",
+      "training_time_minutes": 0
+    }
+  ],
+  "timestamp": "2026-01-20T09:33:46.931775"
+}

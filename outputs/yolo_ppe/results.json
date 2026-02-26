@@ -1,0 +1,23 @@
+{
+  "dataset": "PPE Safety Equipment (Reached PPE Data set)",
+  "dataset_stats": {
+    "train_images": 46388,
+    "valid_images": 18479,
+    "test_images": 13617,
+    "total_images": 78484,
+    "num_classes": 43
+  },
+  "model": "yolov8n",
+  "training_time": 113376.42122149467,
+  "training_time_hours": 31.493450339304076,
+  "eval": {
+    "mAP50": 0.555874601599232,
+    "mAP50-95": 0.3730481055786532,
+    "precision": 0.5366019923995656,
+    "recall": 0.5925865602321435
+  },
+  "speed": {
+    "fps": 24.509761412370512,
+    "avg_inference_time_ms": 40.80007076263428
+  }
+}

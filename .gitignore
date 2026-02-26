@@ -37,15 +37,18 @@ datasets/
 *.zip
 *.tar.gz
 
-# Model outputs
-outputs/
-results/
-runs/
+# Model weights and large binaries (>100MB - not allowed on GitHub)
 checkpoints/
+**/weights/
 *.pth
 *.pt
 *.ckpt
 *.weights
+*.torchscript
+**/predictions.json
+
+# Allow JSON results, images, CSVs inside output directories
+# (outputs/, results/, runs/ are tracked - only model files above are excluded)
 
 # Logs
 *.log
