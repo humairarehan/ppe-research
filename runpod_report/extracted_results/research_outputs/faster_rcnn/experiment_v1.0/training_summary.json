@@ -1,0 +1,54 @@
+{
+  "experiment": {
+    "name": "Faster-RCNN-ResNet50-FPN",
+    "version": "1.0",
+    "seed": 42
+  },
+  "training": {
+    "epochs": 5,
+    "batch_size": 8,
+    "grad_accumulation": 4,
+    "image_size": 640,
+    "base_lr": 0.005,
+    "lr_scheduler": "cosine",
+    "warmup_iters": 3000,
+    "weight_decay": 0.0005,
+    "momentum": 0.937,
+    "checkpoint_period": 1,
+    "grad_clip_norm": 1.0
+  },
+  "augmentation": {
+    "horizontal_flip": 0.5,
+    "brightness": [
+      0.985,
+      1.015
+    ],
+    "saturation": [
+      0.3,
+      1.7
+    ],
+    "hue": [
+      -0.015,
+      0.015
+    ]
+  },
+  "results": {
+    "start_time": "2026-01-22T05:19:50.889540",
+    "end_time": "2026-01-22T05:34:24.875282",
+    "duration_seconds": 873.985742,
+    "duration_hours": 0.24277381722222222
+  },
+  "metrics": {
+    "mAP50-95": 25.248268630619343,
+    "mAP50": 43.320739651373124,
+    "mAP75": 24.821640956682298,
+    "AP_small": 11.203557019918707,
+    "AP_medium": 15.948743970476386,
+    "AP_large": 24.74144176215823
+  },
+  "hardware": {
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "cuda": "12.4",
+    "pytorch": "2.4.1+cu124"
+  }
+}

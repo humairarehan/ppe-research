@@ -1,0 +1,15 @@
+\begin{table}[htbp]
+\centering
+\caption{Model Architecture Specifications and Computational Requirements}
+\label{tab:model_specs}
+\begin{tabular}{lcccc}
+\hline
+\textbf{Model} & \textbf{Backbone} & \textbf{Parameters (M)} & \textbf{GFLOPs} & \textbf{Batch Size} \\
+\hline
+YOLOv8n & CSPDarknet & 3.2 & 8.7 & 32 \\
+YOLOv13n & HyperACE + FullPAD & 3.1 & 8.4 & 32 \\
+RT-DETR-L & HGNetv2 & 32.0 & 92.0 & 16 \\
+Faster R-CNN & ResNet50-FPN & 41.8 & 134.0 & 16 \\
+\hline
+\end{tabular}
+\end{table}

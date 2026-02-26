@@ -1,0 +1,5 @@
+Model,Epochs,mAP50,mAP50-95,Precision,Recall,Training Time (hrs)
+YOLOv8n,15,55.03,36.36,51.92,58.80,1.01
+RT-DETR-L,15,54.48,36.53,53.19,60.95,4.40
+YOLOv13n,15,55.15,37.02,54.65,57.89,1.32
+Faster R-CNN,15,54.53,34.70,,,2.38

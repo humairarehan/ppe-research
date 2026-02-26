@@ -1,0 +1,15 @@
+\begin{table}[htbp]
+\centering
+\caption{Performance Comparison of Object Detection Architectures on PPE Dataset}
+\label{tab:main_results}
+\begin{tabular}{lcccccc}
+\hline
+\textbf{Model} & \textbf{Arch.} & \textbf{mAP@50} & \textbf{mAP@50-95} & \textbf{Precision} & \textbf{Recall} & \textbf{Time (h)} \\
+\hline
+YOLOv8n & Single & 55.03 & 36.36 & 51.92 & 58.80 & 1.01 \\
+YOLOv13n & Single & \textbf{55.15} & \textbf{37.02} & 54.65 & 57.89 & 1.32 \\
+RT-DETR-L & Transformer & 54.48 & 36.53 & 53.19 & 60.95 & 4.40 \\
+Faster R-CNN & Two & 54.53 & 34.70 & -- & -- & 2.38 \\
+\hline
+\end{tabular}
+\end{table}

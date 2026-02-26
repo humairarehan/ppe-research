@@ -1,0 +1,25 @@
+{
+  "total_iterations": 21734,
+  "epochs": 15.0,
+  "training_time_hours": 1.47,
+  "final_metrics": {
+    "total_loss": 0.3095,
+    "classification_accuracy": 95.89,
+    "fg_classification_accuracy": 74.77,
+    "false_negative_rate": 20.89,
+    "loss_box_reg": 0.1605,
+    "loss_cls": 0.1172
+  },
+  "loss_progression": [
+    {
+      "iteration": 19,
+      "total_loss": 3.9066,
+      "cls_accuracy": 11.38
+    },
+    {
+      "iteration": 21734,
+      "total_loss": 0.3095,
+      "cls_accuracy": 95.89
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "experiment": {
+    "name": "PPE_Detection_Comparative_Study",
+    "version": "1.0.0",
+    "date": "2026-01-21T16:31:22.825881",
+    "researcher": "PhD Research Team",
+    "institution": "Research Lab",
+    "objective": "Unbiased comparison of object detection architectures for PPE detection",
+    "hypothesis": "Different architectures show varying performance-efficiency tradeoffs for PPE detection"
+  },
+  "hardware": {
+    "device": "NVIDIA A100-SXM4-80GB",
+    "vram_gb": 85.097971712,
+    "cuda_version": "12.4",
+    "pytorch_version": "2.4.1+cu124"
+  },
+  "dataset": {
+    "name": "Reached PPE Data set",
+    "source": "Roboflow",
+    "total_images": 78484,
+    "train_images": 46388,
+    "val_images": 18479,
+    "test_images": 13617,
+    "num_classes": 43,
+    "image_format": "YOLO txt format"
+  },
+  "training_config": {
+    "epochs": 15,
+    "image_size": 640,
+    "batch_effective": 32,
+    "seed": 42,
+    "patience": 15,
+    "warmup_epochs": 3,
+    "optimizer": "auto",
+    "lr_initial": 0.01,
+    "lr_final_fraction": 0.01,
+    "momentum": 0.937,
+    "weight_decay": 0.0005,
+    "augmentation": {
+      "hsv_h": 0.015,
+      "hsv_s": 0.7,
+      "hsv_v": 0.4,
+      "degrees": 0.0,
+      "translate": 0.1,
+      "scale": 0.5,
+      "shear": 0.0,
+      "perspective": 0.0,
+      "flipud": 0.0,
+      "fliplr": 0.5,
+      "mosaic": 1.0,
+      "mixup": 0.0,
+      "copy_paste": 0.0,
+      "close_mosaic": 10
+    },
+    "amp": true,
+    "cache": false,
+    "workers": 8,
+    "deterministic": true
+  },
+  "models": {
+    "yolov8n": {
+      "model_config": {
+        "full_name": "YOLOv8 Nano",
+        "architecture": "Single-stage anchor-free",
+        "backbone": "CSPDarknet",
+        "pretrained": "COCO",
+        "batch_size": 32,
+        "gradient_accumulation": 1
+      },
+      "training_config": {
+        "epochs": 15,
+        "image_size": 640,
+        "batch_effective": 32,
+        "seed": 42,
+        "patience": 15,
+        "warmup_epochs": 3,
+        "optimizer": "auto",
+        "lr_initial": 0.01,
+        "lr_final_fraction": 0.01,
+        "momentum": 0.937,
+        "weight_decay": 0.0005,
+        "augmentation": {
+          "hsv_h": 0.015,
+          "hsv_s": 0.7,
+          "hsv_v": 0.4,
+          "degrees": 0.0,
+          "translate": 0.1,
+          "scale": 0.5,
+          "shear": 0.0,
+          "perspective": 0.0,
+          "flipud": 0.0,
+          "fliplr": 0.5,
+          "mosaic": 1.0,
+          "mixup": 0.0,
+          "copy_paste": 0.0,
+          "close_mosaic": 10
+        },
+        "amp": true,
+        "cache": false,
+        "workers": 8,
+        "deterministic": true
+      }
+    },
+    "rtdetr-l": {
+      "model_config": {
+        "full_name": "Real-Time DETR Large",
+        "architecture": "Transformer-based",
+        "backbone": "HGNetv2",
+        "pretrained": "COCO",
+        "batch_size": 16,
+        "gradient_accumulation": 2
+      },
+      "training_config": {
+        "epochs": 15,
+        "image_size": 640,
+        "batch_effective": 32,
+        "seed": 42,
+        "patience": 15,
+        "warmup_epochs": 3,
+        "optimizer": "auto",
+        "lr_initial": 0.01,
+        "lr_final_fraction": 0.01,
+        "momentum": 0.937,
+        "weight_decay": 0.0005,
+        "augmentation": {
+          "hsv_h": 0.015,
+          "hsv_s": 0.7,
+          "hsv_v": 0.4,
+          "degrees": 0.0,
+          "translate": 0.1,
+          "scale": 0.5,
+          "shear": 0.0,
+          "perspective": 0.0,
+          "flipud": 0.0,
+          "fliplr": 0.5,
+          "mosaic": 1.0,
+          "mixup": 0.0,
+          "copy_paste": 0.0,
+          "close_mosaic": 10
+        },
+        "amp": true,
+        "cache": false,
+        "workers": 8,
+        "deterministic": true
+      }
+    }
+  },
+  "total_training_time_hours": 5.447576037247976
+}

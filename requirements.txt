@@ -1,0 +1,35 @@
+# Core dependencies
+roboflow
+torch>=2.0.0
+torchvision>=0.15.0
+ultralytics>=8.0.0
+transformers>=4.30.0
+timm
+pycocotools
+
+# Detectron2 for Faster R-CNN
+# Install separately: pip install 'git+https://github.com/facebookresearch/detectron2.git'
+# Or for Windows: conda install -c conda-forge detectron2
+
+# Additional dependencies
+opencv-python
+pillow
+matplotlib
+numpy
+pandas
+tqdm
+scipy
+pyyaml
+notebook
+
+# Evaluation
+scikit-learn
+seaborn
+tabulate
+
+# Accelerate training (optional but recommended)
+accelerate
+tensorboard
+
+# For CUDA support (if available)
+# Make sure to install PyTorch with CUDA support from pytorch.org

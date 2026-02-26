@@ -1,0 +1,11 @@
+================================================================================
+STATISTICAL ANALYSIS OF MODEL PERFORMANCE
+================================================================================
+
+Research Configuration:
+  Seed: 42
+  Epochs: 15
+  Image Size: 640
+  Effective Batch: 32
+
+Model Performance Summary:
